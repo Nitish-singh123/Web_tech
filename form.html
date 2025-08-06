@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form fillup</title>
+</head>
+<body bgcolor="yellow">
+    <center>
+        <h2>IIT Bombay</h2>
+        <b>student details</b>
+    </center>
+    <hr color="black">
+    <form method="post" action="myserver.php"> <pre>
+        <fieldset color:"blue">
+            <legend align="left"> Personal Information</legend> <p>
+            Name:<input type="text" placeholder="Enter your name"><br>
+         Address:<input type="text" placeholder="Enter your address"><br>
+           Email:<input type="text" placeholder="Enter your Email address"><br>
+        password:<input type="password" placeholder="Enter your password"><br>
+           Phone:<input type="password" placeholder="Enter your phone number"><br>
+           <label> sex:<input type="radio" value="Male" name="gender">Male 
+           </label>
+         <label>       <input type="radio" value="female" name="gender">Female
+        </label></p>
+        </fieldset></pre>
+        <fieldset>
+            <legend align="right">hobby and education</legend>
+            <p>
+                hobbies
+                :<input type="checkbox" name="chk1" value="watching movies">Movies
+                :<input type="checkbox" name="chk2" value="listening music">Music
+                :<input type="checkbox" name="chk3" value="reading books">Books
+                :<input type="checkbox" name="chk4" value="writing poems">Poems
+            </p>
+            <p>
+                education:
+                <select>
+                    <option value="phd">Phd</option>
+                    <option value="master">Master</option>
+                    <option value="graduate">Graduate</option>
+                    <option value="intermediate">intermediate</option>
+                </select>
+            </p>  </fieldset>
+        fewwords:        <br>
+        <textarea rows="5" columns="6" placeholder="give your valuable feedback">
+        </textarea>
+        <p>
+            <input type="Submit" value="send">
+            <input type="reset"value="clear">
+        </p>
+    </form>  
+</body>
+</html>

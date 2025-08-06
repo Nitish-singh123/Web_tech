@@ -1,0 +1,17 @@
+.loader{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    border-radius: 50%;
+    border:4px solid chartreuse;
+    border-top:4px solid red;
+    animation:spinAnimate 1s linear 1s infinite normal;
+}
+@keyframes spinAnimate{
+    from{
+        transform: rotate(0deg);
+    }
+     to{
+        transform:rotate(360deg);
+     }
+}

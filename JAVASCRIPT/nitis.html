@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Number Checker</title>
+</head>
+<body>
+    <h1>Prime Number Checker</h1>
+    <input type="text" id="numInput">
+    <button id="checkBtn"> Check</button>
+    <p id="result"></p>
+    <script>
+        function isPrime(num){
+            if(num<=1)return false;
+            for(let i=2;i<num;i++){
+                if(num%i===0) return false;
+            }
+            return true;
+        }
+        const checkBtn=document.getElementById("checkBtn");
+        checkBtn.addEventListener("click",function(){
+            const numInput=document.getElementById("numInput").value;
+            const result=document.getElementById("result");
+            result.innerHTML=isPrime(numInput)?"Prime":"Not prime";
+        });
+    </script>
+</body>
+</html>
